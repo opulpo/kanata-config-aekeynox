@@ -11,6 +11,12 @@
   ;; but requires Kanata 1.13.0 or newer.
   ;; https://github.com/jtroo/kanata/issues/2115
   ;; windows-sync-keystates none
+
+  linux-dev-names-include (
+    "ThinkPad Extra Buttons"
+    "AT Translated Set 2 keyboard"
+  )
+
 )
 
 ;; Timing variables for tap-hold effects.
